@@ -25,7 +25,7 @@ h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: .98; }
 h1 em, h2 em { color: var(--terra); font-weight: 400; }
 .section-heading h2 { margin: 0; font-size: clamp(3.2rem, 6vw, 6.2rem); letter-spacing: -.055em; }
-.site-header { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 18px 4vw; background: rgba(245,239,228,.94); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+.site-header { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 18px 4vw; background: rgba(245,239,228,.94); border-bottom: 1px solid var(--line); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--serif); font-size: 1.05rem; }
 .brand span { display: grid; place-items: center; width: 34px; height: 34px; color: var(--paper); background: var(--terra); border-radius: 50%; font-family: var(--sans); font-size: .68rem; font-weight: 700; letter-spacing: .08em; }
 .site-nav { display: flex; align-items: center; gap: 28px; }
@@ -129,7 +129,7 @@ h1 em, h2 em { color: var(--terra); font-weight: 400; }
 .reveal.visible { opacity: 1; transform: none; }
 
 @media (max-width: 800px) {
-  .section-shell { width: min(100% - 32px, 1180px); }
+  .section-shell { width: min(calc(100% - 32px), 1180px); }
   .section-pad { padding-block: 76px; }
   .site-header { padding: 14px 16px; }
   .nav-toggle { display: block; }
