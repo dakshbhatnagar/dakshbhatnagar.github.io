@@ -125,7 +125,7 @@ h1 em, h2 em { color: var(--terra); font-weight: 400; }
 .case-tools span { padding: 7px 12px; background: var(--sand); border-radius: 999px; font-size: .72rem; }
 .case-footer { display: flex; justify-content: space-between; padding-top: 60px; border-top: 1px solid var(--line); }
 .case-footer a { color: var(--terra); font-family: var(--serif); font-size: 1.35rem; text-decoration: none; }
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+.reveal { opacity: 1; transform: none; }
 .reveal.visible { opacity: 1; transform: none; }
 
 @media (max-width: 800px) {
